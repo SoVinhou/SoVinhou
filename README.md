@@ -56,9 +56,6 @@ Personal portfolio website with an AI chatbot trained on resume and project data
 
 ---
 
-## 🌟 Fun Fact
-I enjoy upgrading PC hardware and playing competitive sports & action games like FIFA, NBA, and GTA.
-
 ---
 
 ## 📫 Let's Connect
